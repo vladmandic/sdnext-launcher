@@ -7,7 +7,6 @@ import {
   Copy,
   Download,
   ExternalLink,
-  Chromium,
   FolderOpen,
   Package,
   Power,
@@ -1312,7 +1311,7 @@ export function App() {
           title={browserUrl ? `Open browser to ${browserUrl}` : 'Open browser (not available)'}
           aria-label="Open browser"
         >
-          <Chromium size={14} aria-hidden="true" />
+          <ExternalLink size={14} aria-hidden="true" />
         </button>
         <button
           className="icon-btn action-btn danger"

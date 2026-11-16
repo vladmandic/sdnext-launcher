@@ -1,3 +1,8 @@
+2026-11-16 12:12: [Build] [TypeScript] Upgrade to TypeScript 6 and use Node16 module resolution for Electron.
+2026-11-16 12:08: [Fix] [Build] Remove Vite 8 config warnings and migrate esbuild options to Rolldown.
+2026-11-16 12:06: [Fix] [Build] Use Vite 8-compatible function-based chunk assignment for vendor bundles.
+2026-11-16 11:59: [Fix] [Dependencies] Upgrade packages, patch transitive advisories, and update the browser icon for Lucide 1.x.
+2026-11-16 11:53: [Build] [Release] Add Linux clean, artifact-check, upload, and publish scripts.
 2026-11-16 11:45: [Fix] [Launch] Detect `Server: ready` as an SD.Next server-ready marker.
 2026-11-16 11:25: [Fix] [Git] Force branch checkout to discard local changes that block switching.
 2026-11-16 10:27: [Fix] [UI] Report upgrade/test completion, verify the installed commit, and refresh version information.

@@ -1,6 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const rootDir = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
   base: './',
@@ -19,25 +22,24 @@ export default defineConfig({
     outDir: 'dist',
     emptyOutDir: true,
     sourcemap: false,
-    minify: 'esbuild',
+    minify: true,
     target: 'esnext',
-    rollupOptions: {
+    rolldownOptions: {
+      treeshake: true,
       output: {
-        manualChunks: {
-          'react-vendor': ['react', 'react-dom'],
-          'xterm-vendor': ['@xterm/xterm', '@xterm/addon-fit'],
+        comments: { legal: false },
+        manualChunks(id) {
+          const normalizedId = id.replace(/\\/g, '/');
+          if (/\/node_modules\/(?:react|react-dom)\//.test(normalizedId)) return 'react-vendor';
+          if (/\/node_modules\/@xterm\/(?:xterm|addon-fit)\//.test(normalizedId)) return 'xterm-vendor';
         },
       },
     },
   },
   resolve: {
     alias: {
-      '@renderer': path.resolve(__dirname, 'src/renderer'),
-      '@shared': path.resolve(__dirname, 'src/shared'),
+      '@renderer': path.resolve(rootDir, 'src/renderer'),
+      '@shared': path.resolve(rootDir, 'src/shared'),
     },
-  },
-  esbuild: {
-    legalComments: 'none',
-    treeShaking: true,
   },
 });
