@@ -4,9 +4,28 @@ allowBuilds:
   esbuild: true
   node-pty: true
 
+minimumReleaseAgeExclude:
+  - '@typescript-eslint/eslint-plugin@8.79.1-alpha.5'
+  - '@typescript-eslint/parser@8.79.1-alpha.5'
+  - '@typescript-eslint/project-service@8.79.1-alpha.5'
+  - '@typescript-eslint/scope-manager@8.79.1-alpha.5'
+  - '@typescript-eslint/tsconfig-utils@8.79.1-alpha.5'
+  - '@typescript-eslint/type-utils@8.79.1-alpha.5'
+  - '@typescript-eslint/types@8.79.1-alpha.5'
+  - '@typescript-eslint/typescript-estree@8.79.1-alpha.5'
+  - '@typescript-eslint/utils@8.79.1-alpha.5'
+  - '@typescript-eslint/visitor-keys@8.79.1-alpha.5'
+
 overrides:
   '@xmldom/xmldom': 0.8.15
   fast-uri: 3.1.9
   'undici@>=6.28.0 <7.0.0': 6.29.1
   'brace-expansion@>=2.0.0 <3.0.0': 2.1.7
-  'minimatch@>=7.0.0 <11.0.1': 11.0.8
+  'minimatch@>=7.0.0 <11.0.25': 11.0.25
+  'cross-spawn@>=7.0.0 <7.1.0': 7.1.2
+  'semver@>=5.0.0 <5.7.3': 5.7.3
+  'semver@>=6.0.0 <6.3.2': 6.3.2
+  'semver@>=7.0.0 <7.8.6': 7.8.6
+  'axios@>=1.0.0 <1.22.0': 1.22.0
+  'tar@>=7.0.0 <8.0.0': 8.2.3
+  'http-cache-semantics@>=4.0.0 <4.3.0': 4.3.0

@@ -1,3 +1,4 @@
+2026-12-30 13:00: [Build] [Dependencies] Upgrade all dependencies, adopt TypeScript 6/7 side-by-side setup, and clear 43 of 45 audit vulnerabilities via pnpm overrides.
 2026-12-30 12:00: [Feature] [Backend] Add Vulkan compute backend (--use-vulkan)
 2026-11-16 12:12: [Build] [TypeScript] Upgrade to TypeScript 6 and use Node16 module resolution for Electron.
 2026-11-16 12:08: [Fix] [Build] Remove Vite 8 config warnings and migrate esbuild options to Rolldown.
