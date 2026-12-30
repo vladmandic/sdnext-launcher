@@ -7,7 +7,8 @@ export type ComputeBackend =
   | 'zluda'
   | 'directml'
   | 'ipex'
-  | 'openvino';
+  | 'openvino'
+  | 'vulkan';
 
 export type ThemePreference = 'system' | 'dark' | 'light';
 

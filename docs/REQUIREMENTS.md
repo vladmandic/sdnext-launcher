@@ -1178,7 +1178,7 @@ export function validateEnvVarName(name: string): ValidatedEnvVarName {
 ```typescript
 const configSchema = z.object({
   autoLaunch: z.boolean(),
-  backend: z.enum(['autodetect', 'cuda', 'rocm', 'zluda', 'directml', 'ipex', 'openvino']),
+  backend: z.enum(['autodetect', 'cuda', 'rocm', 'zluda', 'directml', 'ipex', 'openvino', 'vulkan']),
   installationPath: z.string().min(1),
   // ... all fields
 });

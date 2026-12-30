@@ -27,6 +27,8 @@ export function toBackendArgs(backend: InstallOptions['backend']): string[] {
       return ['--use-ipex'];
     case 'openvino':
       return ['--use-openvino'];
+    case 'vulkan':
+      return ['--use-vulkan'];
     default:
       return [];
   }

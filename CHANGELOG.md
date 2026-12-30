@@ -1,3 +1,4 @@
+2026-12-30 12:00: [Feature] [Backend] Add Vulkan compute backend (--use-vulkan)
 2026-11-16 12:12: [Build] [TypeScript] Upgrade to TypeScript 6 and use Node16 module resolution for Electron.
 2026-11-16 12:08: [Fix] [Build] Remove Vite 8 config warnings and migrate esbuild options to Rolldown.
 2026-11-16 12:06: [Fix] [Build] Use Vite 8-compatible function-based chunk assignment for vendor bundles.

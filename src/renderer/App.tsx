@@ -1449,6 +1449,7 @@ export function App() {
               <option value="directml">DirectML</option>
               <option value="ipex">Intel Ipex</option>
               <option value="openvino">OpenVino</option>
+              <option value="vulkan">Vulkan</option>
             </select>
             {startup.recommendedBackend && config.backend !== startup.recommendedBackend && (
               <div style={{ fontSize: '0.85em', color: '#888', marginTop: '4px' }}>

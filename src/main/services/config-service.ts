@@ -10,7 +10,7 @@ const ConfigSchema = z.object({
   upgrade: z.boolean().default(false),
   wipe: z.boolean().default(false),
   useUv: z.boolean().default(false),
-  backend: z.enum(['autodetect', 'cuda', 'rocm', 'zluda', 'directml', 'ipex', 'openvino']).default('autodetect'),
+  backend: z.enum(['autodetect', 'cuda', 'rocm', 'zluda', 'directml', 'ipex', 'openvino', 'vulkan']).default('autodetect'),
   repositoryBranch: z.enum(['master', 'dev']),
   installationPath: z.string().min(1).refine(
     (val) => {
