@@ -1,6 +1,6 @@
 {
   "name": "sdnext-launcher",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "packageManager": "pnpm@11.24.0",
   "description": "SD.Next Windows installer and launcher",
   "main": "dist/electron/main/main.js",
